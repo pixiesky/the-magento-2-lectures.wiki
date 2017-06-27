@@ -1,1 +1,1 @@
-__The Magento 2 Lectures__ - [Support this series](https://www.patreon.com/the_magento2_lectures) | [Full Playlist](https://www.youtube.com/playlist?list=PLRAec6rAAjctAbfotv5lSOIWOJNdweXDm)
+__The Magento 2 Lectures__ - _By Andy Myers_ | [Support this series](https://www.patreon.com/the_magento2_lectures) | [Full Playlist](https://www.youtube.com/playlist?list=PLRAec6rAAjctAbfotv5lSOIWOJNdweXDm)
