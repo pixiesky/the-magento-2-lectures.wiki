@@ -186,3 +186,5 @@ Try
 `composer`
 
 _Tada!_
+
+__NOTE: At this point Magento 2 won't work, we need to create our own Nginx configuration for that. Subscribe for Episode 4 to see how this is done.__
