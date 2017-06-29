@@ -1,6 +1,6 @@
 EP 3 - Installing PHP, Nginx, Mysql and Composer
 ---
-_See: https://youtu.be/F6v6b7cwYY0_
+[Click here to watch](https://youtu.be/F6v6b7cwYY0)
 
 __Install php__
 
